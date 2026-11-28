@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T13:01:18.539Z",
+ "generatedAt": "2026-11-28T20:54:21.247Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2785,7 +2785,7 @@
     ],
     [
      "2026-11-28",
-     59189.9662
+     59299.2011
     ]
    ]
   },
@@ -3707,28 +3707,28 @@
    "prevClose": 44.15
   },
   {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1645.9202,
-   "changePct": -0.91,
-   "changePctWindow": -17.85,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-11-28",
-   "prevClose": 1661.109
-  },
-  {
    "symbol": "BTC",
    "name": "Bitcoin",
-   "price": 59189.9662,
-   "changePct": -1.14,
-   "changePctWindow": -17.01,
+   "price": 59299.2011,
+   "changePct": -0.96,
+   "changePctWindow": -16.86,
    "currency": "USD",
    "kind": "crypto",
    "session": "live",
    "observedAt": "2026-11-28",
    "prevClose": 59871.6691
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1644.4169,
+   "changePct": -1,
+   "changePctWindow": -17.93,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-11-28",
+   "prevClose": 1661.109
   },
   {
    "symbol": "SNDK",
