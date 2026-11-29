@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T10:19:49.730Z",
+ "generatedAt": "2026-11-29T18:52:13.313Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2769,7 +2769,7 @@
     ],
     [
      "2026-11-29",
-     58417.321
+     60632.0824
     ]
    ]
   },
@@ -3327,6 +3327,18 @@
  },
  "quotes": [
   {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 60632.0824,
+   "changePct": 2.19,
+   "changePctWindow": -9.13,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-11-29",
+   "prevClose": 59331.4483
+  },
+  {
    "symbol": "^GSPC",
    "name": "S&P 500",
    "price": 7297.4902,
@@ -3337,6 +3349,18 @@
    "session": "close",
    "observedAt": "2026-11-27",
    "prevClose": 7182.7798
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1671.8731,
+   "changePct": 1.56,
+   "changePctWindow": -10.04,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-11-29",
+   "prevClose": 1646.1343
   },
   {
    "symbol": "CRM",
@@ -3685,30 +3709,6 @@
    "session": "post",
    "observedAt": "2026-11-27T21:59:54.000Z",
    "prevClose": 44.15
-  },
-  {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 58417.321,
-   "changePct": -1.54,
-   "changePctWindow": -12.45,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-11-29",
-   "prevClose": 59331.4483
-  },
-  {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1608.5056,
-   "changePct": -2.29,
-   "changePctWindow": -13.45,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-11-29",
-   "prevClose": 1646.1343
   },
   {
    "symbol": "SNDK",
