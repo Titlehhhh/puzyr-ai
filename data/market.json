@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T02:02:33.277Z",
+ "generatedAt": "2026-11-29T10:19:49.730Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2769,7 +2769,7 @@
     ],
     [
      "2026-11-29",
-     59220.3904
+     58417.321
     ]
    ]
   },
@@ -3543,18 +3543,6 @@
    "prevClose": 353.34
   },
   {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 59220.3904,
-   "changePct": -0.19,
-   "changePctWindow": -11.25,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-11-29",
-   "prevClose": 59331.4483
-  },
-  {
    "symbol": "MU",
    "name": "Micron Technology",
    "price": 645.66,
@@ -3589,18 +3577,6 @@
    "session": "post",
    "observedAt": "2026-11-27T21:59:01.000Z",
    "prevClose": 23.76
-  },
-  {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1641.7688,
-   "changePct": -0.27,
-   "changePctWindow": -11.66,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-11-29",
-   "prevClose": 1646.1343
   },
   {
    "symbol": "AMD",
@@ -3709,6 +3685,30 @@
    "session": "post",
    "observedAt": "2026-11-27T21:59:54.000Z",
    "prevClose": 44.15
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 58417.321,
+   "changePct": -1.54,
+   "changePctWindow": -12.45,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-11-29",
+   "prevClose": 59331.4483
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1608.5056,
+   "changePct": -2.29,
+   "changePctWindow": -13.45,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-11-29",
+   "prevClose": 1646.1343
   },
   {
    "symbol": "SNDK",
