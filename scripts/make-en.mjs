@@ -96,8 +96,6 @@ const REPLACEMENTS = [
     '<button class="tool" id="soundBtn" type="button" aria-pressed="true">Sound</button>'],
   ['<p class="gauge-state" id="stateChip" data-state="calm">Устойчив</p>',
     `<p class="gauge-state" id="stateChip" data-state="calm">${en.states.calm}</p>`],
-  ['<span class="mono" id="targetDate">31 марта 2028, 23:59</span>',
-    '<span class="mono" id="targetDate">31 March 2028, 23:59</span>'],
   ['<span class="readout-name" id="chartName">Индекс пузыря</span>',
     '<span class="readout-name" id="chartName">Bubble index</span>'],
   ['<p class="stamp" id="dataStamp">данные не загружены</p>',

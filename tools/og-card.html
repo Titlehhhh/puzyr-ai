@@ -62,9 +62,14 @@
 
   .lead { align-self: center; min-width: 0; }
   .kicker {
-    margin: 0 0 14px;
+    margin: 0 0 16px;
     font-family: var(--mono); font-size: 13px; letter-spacing: .22em;
     text-transform: uppercase; color: var(--amber);
+  }
+  .left-label {
+    margin: 0 0 10px;
+    font-family: var(--mono); font-size: 12px; letter-spacing: .24em;
+    text-transform: uppercase; color: var(--label);
   }
   .big {
     margin: 0;
@@ -118,13 +123,9 @@
     </div>
 
     <div class="lead">
-      <p class="kicker">ИИ-пузырь лопнет</p>
+      <p class="kicker">ИИ-пузырь лопнет 31 марта 2028</p>
+      <p class="left-label">осталось</p>
       <h1 class="big" id="big">1 год 3 месяца</h1>
-      <p class="sub">
-        <b>31.03.2028 23:59</b>
-        <span class="sep">·</span>
-        <span>до разрыва мембраны</span>
-      </p>
       <p class="url">titlehhhh.github.io/puzyr-ai</p>
     </div>
 
@@ -227,7 +228,7 @@
       var points = m && m.series && m.series.bubble && m.series.bubble.points;
       if (!points || !points.length) return;
       document.getElementById('index').textContent =
-        String(points[points.length - 1][1]).replace('.', ',');
+        Number(points[points.length - 1][1]).toFixed(1).replace('.', ',');
     })
     .catch(function () { /* карточка остаётся с прочерком */ });
 })();

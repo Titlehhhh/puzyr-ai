@@ -26,7 +26,7 @@
   var I18N = {
     ru: {
       station: 'Станция наблюдения',
-      kicker: 'ИИ-пузырь лопнет 31 марта 2028',
+      kicker: 'ИИ-пузырь лопнет 31 марта 2028 — осталось',
       shareNative: 'Поделиться',
       shareCopy: 'Скопировать ссылку',
       deadline: 'До разрыва',
@@ -122,7 +122,7 @@
     },
     en: {
       station: 'Observation station',
-      kicker: 'The AI bubble bursts on 31 March 2028',
+      kicker: 'The AI bubble bursts on 31 March 2028 — remaining',
       shareNative: 'Share',
       shareCopy: 'Copy link',
       deadline: 'Until rupture',
@@ -916,7 +916,8 @@
     if (shareMainBtn) shareMainBtn.textContent = canShare() ? t('shareNative') : t('shareCopy');
     var shareGroup = $('.share');
     if (shareGroup) shareGroup.setAttribute('aria-label', t('shareNative'));
-    $('#targetDate').textContent = fmtDateLong(target);
+    var targetDate = $('#targetDate');
+    if (targetDate) targetDate.textContent = fmtDateLong(target);
     $('#deadlineValue').textContent = fmtShortDate(target);
     syncSoundLabel();
     paintObservations();
