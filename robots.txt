@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://titlehhhh.github.io/puzyr-ai/sitemap.xml

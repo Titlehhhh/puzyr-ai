@@ -32,8 +32,8 @@ jobs:
       - name: Собрать статику
         run: |
           mkdir -p _site
-          cp index.html styles.css app.js fonts.css _site/
-          cp -r data fonts _site/
+          cp index.html styles.css app.js fonts.css og.png robots.txt sitemap.xml _site/
+          cp -r data fonts en _site/
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v6

@@ -436,6 +436,29 @@ async function main() {
   await mkdir(dirname(OUT), { recursive: true });
   await writeFile(OUT, JSON.stringify(payload, null, 1) + '\n', 'utf8');
 
+  // Бейджи для чужих README: shields.io читает этот формат напрямую.
+  // Чем больше людей поставят бейдж, тем чаще ссылка попадает на глаза.
+  const bubblePoints = charts.bubble?.points || [];
+  const lastIndex = bubblePoints.length ? bubblePoints[bubblePoints.length - 1][1] : null;
+  const daysLeft = Math.max(0, Math.ceil((Date.parse('2028-03-31T23:59:59Z') - Date.now()) / 86400000));
+  const badges = {
+    'badge.json': {
+      schemaVersion: 1,
+      label: 'bubble index',
+      message: lastIndex === null ? '—' : lastIndex.toFixed(1),
+      color: 'orange',
+    },
+    'badge-days.json': {
+      schemaVersion: 1,
+      label: 'AI bubble bursts in',
+      message: `${daysLeft} ${daysLeft === 1 ? 'day' : 'days'}`,
+      color: daysLeft < 100 ? 'critical' : 'yellow',
+    },
+  };
+  for (const [name, body] of Object.entries(badges)) {
+    await writeFile(resolve(dirname(OUT), name), JSON.stringify(body) + '\n', 'utf8');
+  }
+
   console.log(`market.json: ${quotes.length} котировок, серий: ${Object.keys(charts).join(', ')}`);
   if (failures.length) console.log('не удалось:', failures.join(' | '));
 }

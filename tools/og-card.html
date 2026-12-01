@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>OG card</title>
+<link rel="stylesheet" href="../fonts.css">
+<style>
+  :root {
+    --plate: #12151A;
+    --face: #0A0C10;
+    --rule: #232830;
+    --ivory: #E7E3D7;
+    --dim: #A2AAB6;
+    --label: #8A93A0;
+    --signal: #E0432A;
+    --amber: #D9A441;
+    --font: "Jost", system-ui, sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    width: 1200px; height: 630px;
+    background:
+      radial-gradient(1200px 700px at 78% 8%, #1B2028 0%, transparent 62%),
+      radial-gradient(900px 600px at 4% 100%, #171C23 0%, transparent 60%),
+      var(--plate);
+    color: var(--ivory);
+    font-family: var(--font);
+    overflow: hidden;
+    position: relative;
+  }
+  .frame {
+    position: absolute; inset: 22px;
+    border: 1px solid var(--rule);
+    padding: 34px 40px 30px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 372px;
+    column-gap: 30px;
+    align-content: space-between;
+  }
+  .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+  .brand { display: flex; align-items: center; gap: 14px; grid-column: 1 / -1; }
+  .mark {
+    width: 26px; height: 26px; border-radius: 50%;
+    background: conic-gradient(from 210deg, #E0432A, #D9A441, #4FA97A, #3CE9FF, #8B5CF6, #E0432A);
+    box-shadow: inset 0 0 0 1px rgba(231, 227, 215, .35);
+    position: relative;
+  }
+  .mark::after {
+    content: ""; position: absolute; left: 6px; top: 5px;
+    width: 10px; height: 7px; border-radius: 50%;
+    background: rgba(255, 255, 255, .85);
+  }
+  .brand-name { font-size: 21px; font-weight: 500; letter-spacing: .16em; }
+  .brand-sub {
+    font-family: var(--mono); font-size: 11px; letter-spacing: .2em;
+    text-transform: uppercase; color: var(--label);
+    padding-left: 16px; border-left: 1px solid var(--rule);
+  }
+
+  .lead { align-self: center; min-width: 0; }
+  .kicker {
+    margin: 0 0 14px;
+    font-family: var(--mono); font-size: 13px; letter-spacing: .22em;
+    text-transform: uppercase; color: var(--amber);
+  }
+  .big {
+    margin: 0;
+    font-size: 92px; font-weight: 300; line-height: 1;
+    letter-spacing: -.02em; color: var(--ivory);
+    white-space: nowrap;
+  }
+  .sub {
+    margin: 20px 0 0;
+    font-size: 15px; letter-spacing: .04em; color: var(--dim);
+    display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;
+  }
+  .sub b { font-family: var(--mono); font-size: 19px; font-weight: 500; color: var(--ivory); }
+  .sub .sep { color: var(--label); }
+  .url {
+    margin: 34px 0 0;
+    font-family: var(--mono); font-size: 14px; letter-spacing: .1em;
+    color: var(--label);
+  }
+
+  .gauge { align-self: center; justify-self: end; text-align: center; }
+  .gauge svg { display: block; width: 356px; height: 356px; }
+  .gauge-value {
+    margin: -96px 0 0;
+    font-family: var(--mono); font-size: 46px; font-weight: 500;
+    letter-spacing: -.01em; color: var(--ivory);
+  }
+  .gauge-value span { font-size: 15px; letter-spacing: .12em; color: var(--label); }
+  .gauge-label {
+    margin: 8px 0 0;
+    font-family: var(--mono); font-size: 10px; letter-spacing: .24em;
+    text-transform: uppercase; color: var(--label);
+  }
+  .index {
+    grid-column: 1 / -1;
+    display: flex; align-items: baseline; gap: 12px;
+    padding-top: 18px; border-top: 1px solid var(--rule);
+    font-family: var(--mono); font-size: 12px; letter-spacing: .18em;
+    text-transform: uppercase; color: var(--label);
+  }
+  .index b { font-size: 16px; letter-spacing: .04em; color: var(--amber); }
+  .index .spacer { flex: 1; }
+</style>
+</head>
+<body>
+  <div class="frame">
+    <div class="brand">
+      <span class="mark"></span>
+      <span class="brand-name">ПУЗЫРЬ&nbsp;AI</span>
+      <span class="brand-sub">Станция наблюдения</span>
+    </div>
+
+    <div class="lead">
+      <p class="kicker">ИИ-пузырь лопнет</p>
+      <h1 class="big" id="big">1 год 3 месяца</h1>
+      <p class="sub">
+        <b>31.03.2028 23:59</b>
+        <span class="sep">·</span>
+        <span>до разрыва мембраны</span>
+      </p>
+      <p class="url">titlehhhh.github.io/puzyr-ai</p>
+    </div>
+
+    <div class="gauge">
+      <svg viewBox="0 0 356 356" aria-hidden="true">
+        <path d="M 77.3 278.7 A 142 142 0 1 1 278.7 278.7" fill="none" stroke="#2E343D" stroke-width="1.2"/>
+        <path d="M 278.7 77.3 A 142 142 0 0 1 278.7 278.7" fill="none" stroke="#E0432A" stroke-width="2.4" opacity=".8"/>
+        <g id="ticks" stroke="#79818D" stroke-width="1"></g>
+        <g id="needle">
+          <path d="M 178 78 l -9 17 l 18 0 z" fill="#E7E3D7"/>
+          <line x1="178" y1="100" x2="178" y2="170" stroke="#E7E3D7" stroke-width="2"/>
+        </g>
+        <circle cx="178" cy="178" r="6" fill="#12151A" stroke="#79818D"/>
+      </svg>
+      <p class="gauge-value"><span id="pressure">1 013</span> <span>гПа</span></p>
+      <p class="gauge-label">давление в пузыре</p>
+    </div>
+
+    <div class="index">
+      <span>Индекс пузыря</span>
+      <b id="index">—</b>
+      <span class="spacer"></span>
+      <span>настоящие котировки · обновляются сами</span>
+    </div>
+  </div>
+
+<script>
+(function () {
+  var TARGET = new Date('2028-03-31T23:59:59').getTime();
+  var SPAN = 1095 * 86400000;
+
+  function plural(n, one, few, many) {
+    var n10 = Math.abs(n) % 10, n100 = Math.abs(n) % 100;
+    if (n10 === 1 && n100 !== 11) return one;
+    if (n10 >= 2 && n10 <= 4 && (n100 < 10 || n100 >= 20)) return few;
+    return many;
+  }
+
+  function human(ms) {
+    var now = new Date();
+    var days = Math.floor(ms / 86400000);
+    var anchor = new Date(now.getTime() + days * 86400000);
+    var y = anchor.getFullYear() - now.getFullYear();
+    var mo = anchor.getMonth() - now.getMonth();
+    var d = anchor.getDate() - now.getDate();
+    if (d < 0) {
+      mo -= 1;
+      d += new Date(anchor.getFullYear(), anchor.getMonth(), 0).getDate();
+    }
+    if (mo < 0) { y -= 1; mo += 12; }
+    var out = [];
+    if (y) out.push(y + ' ' + plural(y, 'год', 'года', 'лет'));
+    if (mo) out.push(mo + ' ' + plural(mo, 'месяц', 'месяца', 'месяцев'));
+    if (d) out.push(d + ' ' + plural(d, 'день', 'дня', 'дней'));
+    if (!out.length) out.push(Math.floor(ms / 3600000) + ' часов');
+    return out.join(' ');
+  }
+
+  function group(n) {
+    return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  }
+
+  // Риски на шкале 950–1250, как на самом приборе.
+  var ticks = document.getElementById('ticks');
+  var cx = 178, cy = 178, r = 142;
+  for (var i = 0; i <= 12; i += 1) {
+    var a = (-135 + (i / 12) * 270) * Math.PI / 180;
+    var inner = i % 2 === 0 ? 22 : 14;
+    var x1 = cx + Math.sin(a) * r, y1 = cy - Math.cos(a) * r;
+    var x2 = cx + Math.sin(a) * (r - inner), y2 = cy - Math.cos(a) * (r - inner);
+    var ln = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+    ln.setAttribute('x1', x1.toFixed(1)); ln.setAttribute('y1', y1.toFixed(1));
+    ln.setAttribute('x2', x2.toFixed(1)); ln.setAttribute('y2', y2.toFixed(1));
+    ticks.appendChild(ln);
+  }
+
+  var remaining = Math.max(0, TARGET - Date.now());
+  var progress = 1 - Math.min(remaining, SPAN) / SPAN;
+  var pressure = Math.round(1013 + progress * 237);
+
+  var big = document.getElementById('big');
+  big.textContent = human(remaining);
+  // Остаток бывает длинным («1 год 3 месяца 30 дней»): подгоняем кегль под одну строку.
+  var size = 92;
+  big.style.fontSize = size + 'px';
+  while (big.scrollWidth > big.clientWidth && size > 46) {
+    size -= 2;
+    big.style.fontSize = size + 'px';
+  }
+
+  document.getElementById('pressure').textContent = group(pressure);
+  document.getElementById('needle').setAttribute(
+    'transform',
+    'rotate(' + (-135 + ((pressure - 950) / 300) * 270).toFixed(2) + ' ' + cx + ' ' + cy + ')'
+  );
+
+  fetch('../data/market.json', { cache: 'no-cache' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (m) {
+      var points = m && m.series && m.series.bubble && m.series.bubble.points;
+      if (!points || !points.length) return;
+      document.getElementById('index').textContent =
+        String(points[points.length - 1][1]).replace('.', ',');
+    })
+    .catch(function () { /* карточка остаётся с прочерком */ });
+})();
+</script>
+</body>
+</html>

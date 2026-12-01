@@ -363,6 +363,15 @@ body[data-state="burst"]    .bubble-cracks path { opacity: 1; stroke: var(--sign
 
 .count { min-width: 0; }
 
+.kicker {
+  margin: 0 0 12px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+
 .human {
   margin: 0;
   font-size: clamp(34px, 4.6vw, 58px);
@@ -391,6 +400,14 @@ body[data-state="burst"]    .bubble-cracks path { opacity: 1; stroke: var(--sign
   border-left: 1px solid var(--rule);
   text-wrap: pretty;
 }
+
+.share {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.share .tool { height: 38px; padding: 0 18px; }
 
 /* ---------- Панели ---------- */
 

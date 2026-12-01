@@ -15,6 +15,9 @@
   /* Глобальный счётчик заходов: GoatCounter, без cookie и без своего сервера. */
   var OBSERVATIONS_URL = 'https://titlehhhh.goatcounter.com/counter/TOTAL.json';
 
+  /* Канонический адрес страницы: для шеринга и для og:url. */
+  var SITE_URL = 'https://titlehhhh.github.io/puzyr-ai/';
+
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -23,6 +26,9 @@
   var I18N = {
     ru: {
       station: 'Станция наблюдения',
+      kicker: 'ИИ-пузырь лопнет 31 марта 2028',
+      shareNative: 'Поделиться',
+      shareCopy: 'Скопировать ссылку',
       deadline: 'До разрыва',
       sound: 'Звук',
       pressure: 'Давление в пузыре',
@@ -116,6 +122,9 @@
     },
     en: {
       station: 'Observation station',
+      kicker: 'The AI bubble bursts on 31 March 2028',
+      shareNative: 'Share',
+      shareCopy: 'Copy link',
       deadline: 'Until rupture',
       sound: 'Sound',
       pressure: 'Pressure in the bubble',
@@ -846,7 +855,11 @@
     }
 
     $('#clockNow').textContent = new Date().toLocaleTimeString(lang === 'ru' ? 'ru-RU' : 'en-US', { hour: '2-digit', minute: '2-digit' });
-    document.title = (remaining > 0 ? main.textContent + ' · ' : 'ПУЗЫРЬ ЛОПНУЛ · ') + 'ПУЗЫРЬ AI';
+    document.title = remaining > 0
+      ? (lang === 'ru'
+        ? main.textContent + ' до лопания ИИ-пузыря · ПУЗЫРЬ AI'
+        : main.textContent + ' until the AI bubble bursts · ПУЗЫРЬ AI')
+      : (lang === 'ru' ? 'ИИ-пузырь лопнул · ПУЗЫРЬ AI' : 'The AI bubble burst · ПУЗЫРЬ AI');
 
     if (remaining <= 0 && !burstFired) fireBurst();
   }
@@ -899,6 +912,10 @@
       if (I18N[lang][key] !== undefined) el.textContent = I18N[lang][key];
     });
     $('#langBtn').textContent = lang === 'ru' ? 'EN' : 'RU';
+    var shareMainBtn = $('#shareMain');
+    if (shareMainBtn) shareMainBtn.textContent = canShare() ? t('shareNative') : t('shareCopy');
+    var shareGroup = $('.share');
+    if (shareGroup) shareGroup.setAttribute('aria-label', t('shareNative'));
     $('#targetDate').textContent = fmtDateLong(target);
     $('#deadlineValue').textContent = fmtShortDate(target);
     syncSoundLabel();
@@ -1005,11 +1022,78 @@
       });
   }
 
+  /* ---------------- Шеринг ---------------- */
+
+  /* Текст для пересылки собирается из живых цифр: остаток, давление, индекс. */
+  function shareText() {
+    var remaining = Math.max(0, target.getTime() - Date.now());
+    var parts = humanize(remaining);
+    var progress = 1 - Math.min(Math.max(remaining, 0), SPAN_DAYS * 86400000) / (SPAN_DAYS * 86400000);
+    var pressure = Math.round(1013 + progress * 237);
+    var points = seriesPoints('bubble');
+    var index = points.length ? points[points.length - 1][1] : null;
+
+    if (lang === 'ru') {
+      var ru = humanMain(parts) + ' — и ИИ-пузырь лопнет. Давление ' + fmtNumber(pressure) + ' гПа';
+      return index === null ? ru + '.' : ru + ', индекс ' + fmtNumber(index) + '.';
+    }
+    var en = humanMain(parts) + ' until the AI bubble bursts. Pressure ' + fmtNumber(pressure) + ' hPa';
+    return index === null ? en + '.' : en + ', index ' + fmtNumber(index) + '.';
+  }
+
+  /* Событие в GoatCounter: видно, сколько людей пересылают и через какой канал. */
+  function trackShare(channel) {
+    try {
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: 'share-' + channel, event: true, title: 'share ' + channel });
+      }
+    } catch (e) { /* счётчик не обязателен */ }
+  }
+
+  function copyLink() {
+    var url = SITE_URL;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { toast(t('copied')); },
+        function () { toast(url); });
+    } else {
+      toast(url);
+    }
+    trackShare('copy');
+  }
+
+  function openShare(channel) {
+    var url = encodeURIComponent(SITE_URL);
+    var text = encodeURIComponent(shareText());
+    var link = channel === 'tg'
+      ? 'https://t.me/share/url?url=' + url + '&text=' + text
+      : 'https://twitter.com/intent/tweet?url=' + url + '&text=' + text;
+    trackShare(channel);
+    window.open(link, '_blank', 'noopener,noreferrer');
+  }
+
+  /* Системный шит есть не везде: на десктопе кнопка копирует ссылку. */
+  function canShare() {
+    return typeof navigator.share === 'function';
+  }
+
+  function shareMain() {
+    if (canShare()) {
+      navigator.share({ title: 'ПУЗЫРЬ AI', text: shareText(), url: SITE_URL })
+        .then(function () { trackShare('native'); })
+        .catch(function () { /* отменили — тихо */ });
+      return;
+    }
+    copyLink();
+  }
+
   /* ---------------- Запуск ---------------- */
 
   function init() {
+    var pageLang = document.documentElement.getAttribute('data-lang');
     var stored = localStorage.getItem(KEY.lang);
-    lang = (stored === 'ru' || stored === 'en') ? stored : 'ru';
+    // Английская копия страницы (/en/) всегда открывается по-английски:
+    // иначе поисковик и читатель видят разное.
+    lang = pageLang === 'en' ? 'en' : ((stored === 'ru' || stored === 'en') ? stored : 'ru');
 
     var born = localStorage.getItem('puzyr.born.v1');
     if (!born) {
@@ -1041,6 +1125,13 @@
     });
 
     $('#langBtn').addEventListener('click', function () {
+      // С английской копии возвращаемся на русскую страницу, а не меняем текст на месте:
+      // у двух версий разные адреса и разные превью.
+      if (pageLang === 'en' && lang === 'en') {
+        localStorage.setItem(KEY.lang, 'ru');
+        location.href = '../';
+        return;
+      }
       lang = lang === 'ru' ? 'en' : 'ru';
       localStorage.setItem(KEY.lang, lang);
       applyLang();
@@ -1081,15 +1172,14 @@
         $('#slip').hidden = false;
       }, 500);
     });
-    $('#slipShare').addEventListener('click', function () {
-      var url = location.origin + location.pathname;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(function () { toast(t('copied')); },
-          function () { toast(url); });
-      } else {
-        toast(url);
-      }
-    });
+    $('#slipShare').addEventListener('click', function () { shareMain(); });
+
+    var mainShareBtn = $('#shareMain');
+    if (mainShareBtn) mainShareBtn.addEventListener('click', shareMain);
+    var tgShareBtn = $('#shareTg');
+    if (tgShareBtn) tgShareBtn.addEventListener('click', function () { openShare('tg'); });
+    var xShareBtn = $('#shareX');
+    if (xShareBtn) xShareBtn.addEventListener('click', function () { openShare('x'); });
 
     var bubbleWrap = $('#bubble');
     if (bubbleWrap) {
