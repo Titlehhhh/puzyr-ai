@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T13:20:44.495Z",
+ "generatedAt": "2026-12-04T08:23:38.195Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -485,35 +485,39 @@
     ],
     [
      "2026-11-20",
-     693.86
+     691.31
     ],
     [
      "2026-11-23",
-     756.24
+     755.12
     ],
     [
      "2026-11-24",
-     732.73
+     729.97
     ],
     [
      "2026-11-25",
-     729.67
+     726.18
     ],
     [
      "2026-11-27",
-     753.43
+     751.91
     ],
     [
      "2026-11-30",
-     766.07
+     765.3
     ],
     [
      "2026-12-01",
-     791.72
+     791.63
     ],
     [
      "2026-12-02",
-     786.74
+     786.01
+    ],
+    [
+     "2026-12-03",
+     786.23
     ]
    ]
   },
@@ -1017,6 +1021,10 @@
     [
      "2026-12-02",
      151.72
+    ],
+    [
+     "2026-12-03",
+     150.57
     ]
    ]
   },
@@ -1520,6 +1528,10 @@
     [
      "2026-12-02",
      457.75
+    ],
+    [
+     "2026-12-03",
+     490.43
     ]
    ]
   },
@@ -2023,6 +2035,10 @@
     [
      "2026-12-02",
      7401.2598
+    ],
+    [
+     "2026-12-03",
+     7405.98
     ]
    ]
   },
@@ -2031,10 +2047,6 @@
    "symbol": "BTC",
    "kind": "crypto",
    "points": [
-    [
-     "2026-06-07",
-     60855.2543
-    ],
     [
      "2026-06-08",
      63273.5374
@@ -2752,8 +2764,12 @@
      58890.4875
     ],
     [
-     "2026-12-03",
-     51895.0333
+     "2026-12-04",
+     52885.5829
+    ],
+    [
+     "2026-12-04",
+     50446.1417
     ]
    ]
   },
@@ -3257,6 +3273,10 @@
     [
      "2026-12-02",
      102.32
+    ],
+    [
+     "2026-12-03",
+     114.85
     ]
    ]
   },
@@ -3304,6 +3324,10 @@
     [
      "2026-12-02",
      111.78
+    ],
+    [
+     "2026-12-03",
+     121.04
     ]
    ]
   }
@@ -3319,400 +3343,400 @@
  },
  "quotes": [
   {
-   "symbol": "IBM",
-   "name": "International Business Machines",
-   "price": 265.666,
-   "changePct": 5.15,
-   "changePctWindow": -10.03,
+   "symbol": "SNDK",
+   "name": "SanDisk",
+   "price": 106.99,
+   "changePct": 5.8,
+   "changePctWindow": -50.73,
    "currency": "USD",
    "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:19:47.000Z",
-   "prevClose": 252.66
-  },
-  {
-   "symbol": "ANT",
-   "name": "Anthropic, PBC",
-   "price": 115.95,
-   "changePct": 3.73,
-   "changePctWindow": 15.04,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:23.000Z",
-   "prevClose": 111.78
-  },
-  {
-   "symbol": "SNOW",
-   "name": "Snowflake Inc",
-   "price": 308.681,
-   "changePct": 3.32,
-   "changePctWindow": 24.25,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:31.000Z",
-   "prevClose": 298.75
-  },
-  {
-   "symbol": "MU",
-   "name": "Micron Technology",
-   "price": 729.19,
-   "changePct": 1.35,
-   "changePctWindow": -24.2,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:40.000Z",
-   "prevClose": 719.51
-  },
-  {
-   "symbol": "^GSPC",
-   "name": "S&P 500",
-   "price": 7401.2598,
-   "changePct": -0.04,
-   "changePctWindow": -0.06,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "close",
-   "observedAt": "2026-12-02",
-   "prevClose": 7404.2002
-  },
-  {
-   "symbol": "AMD",
-   "name": "Advanced Micro Devices",
-   "price": 457.5,
-   "changePct": -0.05,
-   "changePctWindow": -6.64,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:23.000Z",
-   "prevClose": 457.75
-  },
-  {
-   "symbol": "WDC",
-   "name": "Western Digital",
-   "price": 321.99,
-   "changePct": -0.37,
-   "changePctWindow": -38.66,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:20.000Z",
-   "prevClose": 323.2
-  },
-  {
-   "symbol": "SMCI",
-   "name": "Super Micro Computer",
-   "price": 25.48,
-   "changePct": -0.39,
-   "changePctWindow": -41.85,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:01.000Z",
-   "prevClose": 25.58
-  },
-  {
-   "symbol": "TSM",
-   "name": "TSMC",
-   "price": 369,
-   "changePct": -0.43,
-   "changePctWindow": -13.17,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:07.000Z",
-   "prevClose": 370.61
-  },
-  {
-   "symbol": "ARM",
-   "name": "Arm Holdings",
-   "price": 172.58,
-   "changePct": -0.71,
-   "changePctWindow": -49.82,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:05.000Z",
-   "prevClose": 173.82
-  },
-  {
-   "symbol": "INTC",
-   "name": "Intel Corp",
-   "price": 59.9689,
-   "changePct": -0.88,
-   "changePctWindow": -45.13,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:36.000Z",
-   "prevClose": 60.5
-  },
-  {
-   "symbol": "MRVL",
-   "name": "Marvell Technology",
-   "price": 152.46,
-   "changePct": -0.95,
-   "changePctWindow": -46.71,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:06.000Z",
-   "prevClose": 153.92
-  },
-  {
-   "symbol": "AVGO",
-   "name": "Broadcom Inc",
-   "price": 335.8125,
-   "changePct": -1.34,
-   "changePctWindow": -14.18,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:07.000Z",
-   "prevClose": 340.36
-  },
-  {
-   "symbol": "GOOGL",
-   "name": "Alphabet Inc",
-   "price": 287.6701,
-   "changePct": -1.36,
-   "changePctWindow": -19.73,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:27.000Z",
-   "prevClose": 291.63
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:59.000Z",
+   "prevClose": 101.12
   },
   {
    "symbol": "STX",
    "name": "Seagate Technology",
-   "price": 569.1657,
-   "changePct": -1.42,
-   "changePctWindow": -34.15,
+   "price": 596.0414,
+   "changePct": 2.47,
+   "changePctWindow": -33.66,
    "currency": "USD",
    "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:19:15.000Z",
-   "prevClose": 577.38
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:26.000Z",
+   "prevClose": 581.69
   },
   {
-   "symbol": "PLTR",
-   "name": "Palantir Technologies",
-   "price": 181.17,
-   "changePct": -1.45,
-   "changePctWindow": 34.71,
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "price": 776.7601,
+   "changePct": 2.06,
+   "changePctWindow": -19.82,
    "currency": "USD",
    "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:19:39.000Z",
-   "prevClose": 183.84
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:59.000Z",
+   "prevClose": 761.1
+  },
+  {
+   "symbol": "ANT",
+   "name": "Anthropic, PBC",
+   "price": 123.3475,
+   "changePct": 1.91,
+   "changePctWindow": 24.57,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:54.000Z",
+   "prevClose": 121.04
+  },
+  {
+   "symbol": "WDC",
+   "name": "Western Digital",
+   "price": 336,
+   "changePct": 1.89,
+   "changePctWindow": -37.41,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:48.000Z",
+   "prevClose": 329.78
   },
   {
    "symbol": "NBIS",
    "name": "Nebius Group",
-   "price": 100.6,
-   "changePct": -1.68,
-   "changePctWindow": -53.06,
+   "price": 116.2983,
+   "changePct": 1.26,
+   "changePctWindow": -47.32,
    "currency": "USD",
    "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:25.000Z",
-   "prevClose": 102.32
-  },
-  {
-   "symbol": "ORCL",
-   "name": "Oracle Corp",
-   "price": 105.15,
-   "changePct": -1.9,
-   "changePctWindow": -49.4,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:19:06.000Z",
-   "prevClose": 107.19
-  },
-  {
-   "symbol": "AMZN",
-   "name": "Amazon.com Inc",
-   "price": 257.45,
-   "changePct": -1.91,
-   "changePctWindow": 7.03,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:10.000Z",
-   "prevClose": 262.47
-  },
-  {
-   "symbol": "MSFT",
-   "name": "Microsoft Corp",
-   "price": 466.72,
-   "changePct": -2.06,
-   "changePctWindow": 15.74,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:26.000Z",
-   "prevClose": 476.54
-  },
-  {
-   "symbol": "META",
-   "name": "Meta Platforms",
-   "price": 632.33,
-   "changePct": -2.16,
-   "changePctWindow": 10.41,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:19:52.000Z",
-   "prevClose": 646.3
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:59.000Z",
+   "prevClose": 114.85
   },
   {
    "symbol": "CRWV",
    "name": "CoreWeave",
-   "price": 50.9856,
-   "changePct": -2.16,
-   "changePctWindow": -49.1,
+   "price": 55.3,
+   "changePct": 1.24,
+   "changePctWindow": -46.64,
    "currency": "USD",
    "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:19:50.000Z",
-   "prevClose": 52.11
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:43.000Z",
+   "prevClose": 54.62
   },
   {
-   "symbol": "APP",
-   "name": "AppLovin Corp",
-   "price": 412,
-   "changePct": -2.46,
-   "changePctWindow": -25.07,
+   "symbol": "MRVL",
+   "name": "Marvell Technology",
+   "price": 163,
+   "changePct": 0.96,
+   "changePctWindow": -44.11,
    "currency": "USD",
    "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:19:17.000Z",
-   "prevClose": 422.37
-  },
-  {
-   "symbol": "ADBE",
-   "name": "Adobe Inc",
-   "price": 217.26,
-   "changePct": -2.49,
-   "changePctWindow": -9.05,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:18:38.000Z",
-   "prevClose": 222.81
-  },
-  {
-   "symbol": "NOW",
-   "name": "ServiceNow",
-   "price": 87.514,
-   "changePct": -2.81,
-   "changePctWindow": -21.15,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:32.000Z",
-   "prevClose": 90.04
-  },
-  {
-   "symbol": "NVDA",
-   "name": "NVIDIA Corp",
-   "price": 147.1768,
-   "changePct": -2.99,
-   "changePctWindow": -27.28,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:28.000Z",
-   "prevClose": 151.72
-  },
-  {
-   "symbol": "SNDK",
-   "name": "SanDisk",
-   "price": 91.42,
-   "changePct": -3.15,
-   "changePctWindow": -54.01,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:38.000Z",
-   "prevClose": 94.395
-  },
-  {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1525.3362,
-   "changePct": -7.3,
-   "changePctWindow": -2.76,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-03",
-   "prevClose": 1645.4147
-  },
-  {
-   "symbol": "HOOD",
-   "name": "Robinhood Markets",
-   "price": 69.52,
-   "changePct": -7.82,
-   "changePctWindow": -11.31,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:38.000Z",
-   "prevClose": 75.42
-  },
-  {
-   "symbol": "CRM",
-   "name": "Salesforce Inc",
-   "price": 175,
-   "changePct": -9.03,
-   "changePctWindow": 5.38,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:21.000Z",
-   "prevClose": 192.37
-  },
-  {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 51895.0333,
-   "changePct": -11.88,
-   "changePctWindow": -14.72,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-03",
-   "prevClose": 58890.4875
-  },
-  {
-   "symbol": "CRCL",
-   "name": "Circle Internet Group",
-   "price": 44.4,
-   "changePct": -11.89,
-   "changePctWindow": -38.94,
-   "currency": "USD",
-   "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:22.000Z",
-   "prevClose": 50.39
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:58.000Z",
+   "prevClose": 161.45
   },
   {
    "symbol": "COIN",
    "name": "Coinbase Global",
-   "price": 94.9,
-   "changePct": -12.21,
-   "changePctWindow": -33.32,
+   "price": 98.2,
+   "changePct": 0.84,
+   "changePctWindow": -39.93,
    "currency": "USD",
    "kind": "equity",
-   "session": "pre",
-   "observedAt": "2026-12-03T13:20:29.000Z",
-   "prevClose": 108.1
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:47.000Z",
+   "prevClose": 97.38
+  },
+  {
+   "symbol": "CRCL",
+   "name": "Circle Internet Group",
+   "price": 45.9822,
+   "changePct": 0.82,
+   "changePctWindow": -44.74,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:37.000Z",
+   "prevClose": 45.61
+  },
+  {
+   "symbol": "SMCI",
+   "name": "Super Micro Computer",
+   "price": 26.1407,
+   "changePct": 0.81,
+   "changePctWindow": -41.05,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:51.000Z",
+   "prevClose": 25.93
+  },
+  {
+   "symbol": "HOOD",
+   "name": "Robinhood Markets",
+   "price": 73.72,
+   "changePct": 0.71,
+   "changePctWindow": -13.92,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:41.000Z",
+   "prevClose": 73.2
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle Corp",
+   "price": 108.307,
+   "changePct": 0.57,
+   "changePctWindow": -49.16,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:45.000Z",
+   "prevClose": 107.69
+  },
+  {
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices",
+   "price": 492.7507,
+   "changePct": 0.47,
+   "changePctWindow": 0.02,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:58.000Z",
+   "prevClose": 490.43
+  },
+  {
+   "symbol": "TSM",
+   "name": "TSMC",
+   "price": 377.75,
+   "changePct": 0.45,
+   "changePctWindow": -11.89,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:56.000Z",
+   "prevClose": 376.05
+  },
+  {
+   "symbol": "AVGO",
+   "name": "Broadcom Inc",
+   "price": 345.28,
+   "changePct": 0.35,
+   "changePctWindow": -13.24,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:57.000Z",
+   "prevClose": 344.08
+  },
+  {
+   "symbol": "ARM",
+   "name": "Arm Holdings",
+   "price": 180.08,
+   "changePct": 0.25,
+   "changePctWindow": -48.14,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:58:36.000Z",
+   "prevClose": 179.63
+  },
+  {
+   "symbol": "META",
+   "name": "Meta Platforms",
+   "price": 628.4,
+   "changePct": 0.14,
+   "changePctWindow": 7.2,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:26.000Z",
+   "prevClose": 627.51
+  },
+  {
+   "symbol": "NOW",
+   "name": "ServiceNow",
+   "price": 87.8769,
+   "changePct": 0.14,
+   "changePctWindow": -23.15,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:05.000Z",
+   "prevClose": 87.75
+  },
+  {
+   "symbol": "IBM",
+   "name": "International Business Machines",
+   "price": 274.9,
+   "changePct": 0.08,
+   "changePctWindow": -2.19,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:56:02.000Z",
+   "prevClose": 274.67
+  },
+  {
+   "symbol": "^GSPC",
+   "name": "S&P 500",
+   "price": 7405.98,
+   "changePct": 0.06,
+   "changePctWindow": 0,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "close",
+   "observedAt": "2026-12-03",
+   "prevClose": 7401.2598
+  },
+  {
+   "symbol": "INTC",
+   "name": "Intel Corp",
+   "price": 63.0886,
+   "changePct": 0.05,
+   "changePctWindow": -42.81,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:53.000Z",
+   "prevClose": 63.06
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet Inc",
+   "price": 291.745,
+   "changePct": 0.01,
+   "changePctWindow": -19.71,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:47.000Z",
+   "prevClose": 291.71
+  },
+  {
+   "symbol": "SNOW",
+   "name": "Snowflake Inc",
+   "price": 283.63,
+   "changePct": 0.01,
+   "changePctWindow": 17.95,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:58:57.000Z",
+   "prevClose": 283.61
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft Corp",
+   "price": 466.58,
+   "changePct": -0.11,
+   "changePctWindow": 13.45,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:34.000Z",
+   "prevClose": 467.11
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon.com Inc",
+   "price": 258.4786,
+   "changePct": -0.12,
+   "changePctWindow": 5.53,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:53.000Z",
+   "prevClose": 258.78
+  },
+  {
+   "symbol": "ADBE",
+   "name": "Adobe Inc",
+   "price": 217.47,
+   "changePct": -0.16,
+   "changePctWindow": -11.09,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:57:32.000Z",
+   "prevClose": 217.81
+  },
+  {
+   "symbol": "PLTR",
+   "name": "Palantir Technologies",
+   "price": 181.36,
+   "changePct": -0.23,
+   "changePctWindow": 33.19,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:57:33.000Z",
+   "prevClose": 181.77
+  },
+  {
+   "symbol": "CRM",
+   "name": "Salesforce Inc",
+   "price": 182.06,
+   "changePct": -0.45,
+   "changePctWindow": 0.18,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:49.000Z",
+   "prevClose": 182.88
+  },
+  {
+   "symbol": "APP",
+   "name": "AppLovin Corp",
+   "price": 398.05,
+   "changePct": -0.69,
+   "changePctWindow": -28.89,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:57:20.000Z",
+   "prevClose": 400.83
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA Corp",
+   "price": 149.4951,
+   "changePct": -0.71,
+   "changePctWindow": -27.83,
+   "currency": "USD",
+   "kind": "equity",
+   "session": "post",
+   "observedAt": "2026-12-04T00:59:58.000Z",
+   "prevClose": 150.57
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1541.1531,
+   "changePct": -4.54,
+   "changePctWindow": -8.69,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-04",
+   "prevClose": 1614.4978
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 50446.1417,
+   "changePct": -4.61,
+   "changePctWindow": -20.27,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-04",
+   "prevClose": 52885.5829
   }
  ]
 }
