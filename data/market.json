@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T07:40:28.754Z",
+ "generatedAt": "2026-12-05T16:35:54.156Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2785,7 +2785,7 @@
     ],
     [
      "2026-12-05",
-     44893.4959
+     42292.5948
     ]
    ]
   },
@@ -3367,18 +3367,6 @@
  },
  "quotes": [
   {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1409.8147,
-   "changePct": -0.17,
-   "changePctWindow": -16.6,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-05",
-   "prevClose": 1412.1916
-  },
-  {
    "symbol": "ADBE",
    "name": "Adobe Inc",
    "price": 217.5811,
@@ -3449,18 +3437,6 @@
    "session": "post",
    "observedAt": "2026-12-05T00:59:50.000Z",
    "prevClose": 254.52
-  },
-  {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 44893.4959,
-   "changePct": -1.04,
-   "changePctWindow": -28.82,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-05",
-   "prevClose": 45365.0916
   },
   {
    "symbol": "GOOGL",
@@ -3761,6 +3737,30 @@
    "session": "post",
    "observedAt": "2026-12-05T00:59:59.000Z",
    "prevClose": 102.46
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 42292.5948,
+   "changePct": -6.77,
+   "changePctWindow": -32.94,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-05",
+   "prevClose": 45365.0916
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1279.182,
+   "changePct": -9.42,
+   "changePctWindow": -24.33,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-05",
+   "prevClose": 1412.1916
   }
  ]
 }
