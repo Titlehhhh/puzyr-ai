@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T03:55:27.422Z",
+ "generatedAt": "2026-12-06T13:26:00.106Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2769,7 +2769,7 @@
     ],
     [
      "2026-12-06",
-     44068.7707
+     46544.8297
     ]
    ]
   },
@@ -3347,28 +3347,28 @@
  },
  "quotes": [
   {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1389.8466,
-   "changePct": 4.62,
-   "changePctWindow": -15.19,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-06",
-   "prevClose": 1328.5122
-  },
-  {
    "symbol": "BTC",
    "name": "Bitcoin",
-   "price": 44068.7707,
-   "changePct": 2.38,
-   "changePctWindow": -28.54,
+   "price": 46544.8297,
+   "changePct": 8.14,
+   "changePctWindow": -24.53,
    "currency": "USD",
    "kind": "crypto",
    "session": "live",
    "observedAt": "2026-12-06",
    "prevClose": 43042.3858
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1428.8471,
+   "changePct": 7.55,
+   "changePctWindow": -12.81,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-06",
+   "prevClose": 1328.5122
   },
   {
    "symbol": "ADBE",
