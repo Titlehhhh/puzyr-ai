@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T02:51:35.472Z",
+ "generatedAt": "2026-12-12T18:04:55.883Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2785,7 +2785,7 @@
     ],
     [
      "2026-12-12",
-     47421.2936
+     47907.7934
     ]
    ]
   },
@@ -3387,6 +3387,18 @@
  },
  "quotes": [
   {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 47907.7934,
+   "changePct": 2.05,
+   "changePctWindow": -27.73,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-12",
+   "prevClose": 46947.1386
+  },
+  {
    "symbol": "CRCL",
    "name": "Circle Internet Group",
    "price": 44.73,
@@ -3459,16 +3471,16 @@
    "prevClose": 84.29
   },
   {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 47421.2936,
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1463.7303,
    "changePct": 1.01,
-   "changePctWindow": -28.47,
+   "changePctWindow": -18.45,
    "currency": "USD",
    "kind": "crypto",
    "session": "live",
    "observedAt": "2026-12-12",
-   "prevClose": 46947.1386
+   "prevClose": 1449.0855
   },
   {
    "symbol": "HOOD",
@@ -3553,18 +3565,6 @@
    "session": "post",
    "observedAt": "2026-12-12T00:59:44.000Z",
    "prevClose": 268.85
-  },
-  {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1455.5611,
-   "changePct": 0.45,
-   "changePctWindow": -18.91,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-12",
-   "prevClose": 1449.0855
   },
   {
    "symbol": "WDC",
