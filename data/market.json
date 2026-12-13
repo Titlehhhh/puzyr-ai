@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T14:37:24.348Z",
+ "generatedAt": "2026-12-13T23:08:15.219Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2769,7 +2769,7 @@
     ],
     [
      "2026-12-13",
-     47883.0327
+     47909.6946
     ]
    ]
   },
@@ -3367,18 +3367,6 @@
  },
  "quotes": [
   {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1481.155,
-   "changePct": 1.59,
-   "changePctWindow": -17.32,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-13",
-   "prevClose": 1458.0204
-  },
-  {
    "symbol": "CRCL",
    "name": "Circle Internet Group",
    "price": 44.73,
@@ -3389,6 +3377,18 @@
    "session": "post",
    "observedAt": "2026-12-12T00:59:53.000Z",
    "prevClose": 44.08
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1477.2642,
+   "changePct": 1.32,
+   "changePctWindow": -17.54,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-13",
+   "prevClose": 1458.0204
   },
   {
    "symbol": "CRWV",
@@ -3511,6 +3511,18 @@
    "prevClose": 21.58
   },
   {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 47909.6946,
+   "changePct": 0.62,
+   "changePctWindow": -26.99,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-13",
+   "prevClose": 47613.8549
+  },
+  {
    "symbol": "NVDA",
    "name": "NVIDIA Corp",
    "price": 128.2887,
@@ -3521,18 +3533,6 @@
    "session": "post",
    "observedAt": "2026-12-12T00:59:59.000Z",
    "prevClose": 127.53
-  },
-  {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 47883.0327,
-   "changePct": 0.57,
-   "changePctWindow": -27.03,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-13",
-   "prevClose": 47613.8549
   },
   {
    "symbol": "GOOGL",
