@@ -86,6 +86,9 @@ const args = [
   url
 ];
 
+// На CI песочница Chrome не поднимается: контейнер без user namespaces.
+if (process.env.CI) args.unshift('--no-sandbox');
+
 await new Promise((done, fail) => {
   const child = spawn(chrome, args, { stdio: ['ignore', 'ignore', 'pipe'] });
   let log = '';

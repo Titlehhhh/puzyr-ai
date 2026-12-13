@@ -27,14 +27,20 @@ jobs:
       - name: Собрать рыночные данные
         run: node scripts/fetch-market.mjs
 
+      # Карточка превью — картинка из тех же цифр. Если Chrome на раннере
+      # не заведётся, котировки всё равно должны уехать: шаг не блокирующий.
+      - name: Собрать карточку превью
+        continue-on-error: true
+        run: node scripts/og-card.mjs
+
       - name: Зафиксировать изменения
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- data/market.json data/badge.json data/badge-days.json; then
+          if git diff --quiet -- data/market.json data/badge.json data/badge-days.json og.png; then
             echo "Котировки не изменились, коммит не нужен"
           else
-            git add data/market.json data/badge.json data/badge-days.json
+            git add data/market.json data/badge.json data/badge-days.json og.png
             git commit -m "chore: обновление котировок"
             git pull --rebase origin main
             git push
