@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T07:32:49.948Z",
+ "generatedAt": "2026-12-13T14:37:24.348Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2769,7 +2769,7 @@
     ],
     [
      "2026-12-13",
-     48482.2552
+     47883.0327
     ]
    ]
   },
@@ -3369,26 +3369,14 @@
   {
    "symbol": "ETH",
    "name": "Ethereum",
-   "price": 1491.2017,
-   "changePct": 2.28,
-   "changePctWindow": -16.76,
+   "price": 1481.155,
+   "changePct": 1.59,
+   "changePctWindow": -17.32,
    "currency": "USD",
    "kind": "crypto",
    "session": "live",
    "observedAt": "2026-12-13",
    "prevClose": 1458.0204
-  },
-  {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 48482.2552,
-   "changePct": 1.82,
-   "changePctWindow": -26.12,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-13",
-   "prevClose": 47613.8549
   },
   {
    "symbol": "CRCL",
@@ -3533,6 +3521,18 @@
    "session": "post",
    "observedAt": "2026-12-12T00:59:59.000Z",
    "prevClose": 127.53
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 47883.0327,
+   "changePct": 0.57,
+   "changePctWindow": -27.03,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-13",
+   "prevClose": 47613.8549
   },
   {
    "symbol": "GOOGL",
