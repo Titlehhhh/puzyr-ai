@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T01:54:30.414Z",
+ "generatedAt": "2026-12-20T08:05:06.110Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2785,7 +2785,7 @@
     ],
     [
      "2026-12-20",
-     46986.2486
+     46491.8145
     ]
    ]
   },
@@ -3743,30 +3743,6 @@
    "prevClose": 613.57
   },
   {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1563.673,
-   "changePct": 0.03,
-   "changePctWindow": -6.13,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-20",
-   "prevClose": 1563.2465
-  },
-  {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 46986.2486,
-   "changePct": -0.12,
-   "changePctWindow": -25.02,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-20",
-   "prevClose": 47042.9018
-  },
-  {
    "symbol": "MU",
    "name": "Micron Technology",
    "price": 804.3,
@@ -3801,6 +3777,30 @@
    "session": "post",
    "observedAt": "2026-12-19T00:59:58.000Z",
    "prevClose": 155.07
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1549.8986,
+   "changePct": -0.85,
+   "changePctWindow": -6.95,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-20",
+   "prevClose": 1563.2465
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 46491.8145,
+   "changePct": -1.17,
+   "changePctWindow": -25.81,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-20",
+   "prevClose": 47042.9018
   }
  ]
 }
