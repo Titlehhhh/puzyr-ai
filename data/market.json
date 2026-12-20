@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T08:05:06.110Z",
+ "generatedAt": "2026-12-20T14:30:18.324Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2785,7 +2785,7 @@
     ],
     [
      "2026-12-20",
-     46491.8145
+     46474.6799
     ]
    ]
   },
@@ -3779,28 +3779,28 @@
    "prevClose": 155.07
   },
   {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1549.8986,
-   "changePct": -0.85,
-   "changePctWindow": -6.95,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-20",
-   "prevClose": 1563.2465
-  },
-  {
    "symbol": "BTC",
    "name": "Bitcoin",
-   "price": 46491.8145,
-   "changePct": -1.17,
-   "changePctWindow": -25.81,
+   "price": 46474.6799,
+   "changePct": -1.21,
+   "changePctWindow": -25.83,
    "currency": "USD",
    "kind": "crypto",
    "session": "live",
    "observedAt": "2026-12-20",
    "prevClose": 47042.9018
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1538.4928,
+   "changePct": -1.58,
+   "changePctWindow": -7.64,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-20",
+   "prevClose": 1563.2465
   }
  ]
 }
