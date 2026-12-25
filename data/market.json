@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T08:06:40.127Z",
+ "generatedAt": "2026-12-25T15:42:03.646Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2785,7 +2785,7 @@
     ],
     [
      "2026-12-25",
-     49893.8013
+     49273.1488
     ]
    ]
   },
@@ -3423,30 +3423,6 @@
  },
  "quotes": [
   {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 49893.8013,
-   "changePct": 1.41,
-   "changePctWindow": -16.14,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-25",
-   "prevClose": 49201.9575
-  },
-  {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1579.3165,
-   "changePct": 1.2,
-   "changePctWindow": 0.59,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-25",
-   "prevClose": 1560.6416
-  },
-  {
    "symbol": "^GSPC",
    "name": "S&P 500",
    "price": 7430.9302,
@@ -3469,6 +3445,30 @@
    "session": "post",
    "observedAt": "2026-12-24T21:59:58.000Z",
    "prevClose": 157.05
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1568.2514,
+   "changePct": 0.49,
+   "changePctWindow": -0.12,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-25",
+   "prevClose": 1560.6416
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 49273.1488,
+   "changePct": 0.14,
+   "changePctWindow": -17.18,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-25",
+   "prevClose": 49201.9575
   },
   {
    "symbol": "APP",
