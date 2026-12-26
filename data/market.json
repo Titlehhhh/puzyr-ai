@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T18:50:51.565Z",
+ "generatedAt": "2026-12-26T22:46:34.001Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2785,7 +2785,7 @@
     ],
     [
      "2026-12-26",
-     49601.5623
+     49150.6641
     ]
    ]
   },
@@ -3663,18 +3663,6 @@
    "prevClose": 80.26
   },
   {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1580.9858,
-   "changePct": -0.44,
-   "changePctWindow": -1.79,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-26",
-   "prevClose": 1587.8991
-  },
-  {
    "symbol": "MRVL",
    "name": "Marvell Technology",
    "price": 159.89,
@@ -3697,18 +3685,6 @@
    "session": "post",
    "observedAt": "2026-12-24T21:45:44.000Z",
    "prevClose": 298.45
-  },
-  {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 49601.5623,
-   "changePct": -0.52,
-   "changePctWindow": -17.54,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-26",
-   "prevClose": 49860.8834
   },
   {
    "symbol": "INTC",
@@ -3807,6 +3783,18 @@
    "prevClose": 27.68
   },
   {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1572.3076,
+   "changePct": -0.98,
+   "changePctWindow": -2.33,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-26",
+   "prevClose": 1587.8991
+  },
+  {
    "symbol": "STX",
    "name": "Seagate Technology",
    "price": 599,
@@ -3817,6 +3805,18 @@
    "session": "regular",
    "observedAt": "2026-12-24T20:52:17.000Z",
    "prevClose": 606.11
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 49150.6641,
+   "changePct": -1.42,
+   "changePctWindow": -18.29,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-26",
+   "prevClose": 49860.8834
   }
  ]
 }
