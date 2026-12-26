@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:08:48.842Z",
+ "generatedAt": "2026-12-26T07:14:55.784Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2785,7 +2785,7 @@
     ],
     [
      "2026-12-26",
-     49838.5281
+     48976.3473
     ]
    ]
   },
@@ -3459,18 +3459,6 @@
    "prevClose": 505.65
   },
   {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 49838.5281,
-   "changePct": -0.04,
-   "changePctWindow": -17.15,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-26",
-   "prevClose": 49860.8834
-  },
-  {
    "symbol": "META",
    "name": "Meta Platforms",
    "price": 736.25,
@@ -3493,18 +3481,6 @@
    "session": "post",
    "observedAt": "2026-12-24T21:21:15.000Z",
    "prevClose": 284.53
-  },
-  {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1586.1129,
-   "changePct": -0.11,
-   "changePctWindow": -1.47,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-26",
-   "prevClose": 1587.8991
   },
   {
    "symbol": "AMZN",
@@ -3817,6 +3793,30 @@
    "session": "regular",
    "observedAt": "2026-12-24T20:52:17.000Z",
    "prevClose": 606.11
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1559.894,
+   "changePct": -1.76,
+   "changePctWindow": -3.1,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-26",
+   "prevClose": 1587.8991
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 48976.3473,
+   "changePct": -1.77,
+   "changePctWindow": -18.58,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-26",
+   "prevClose": 49860.8834
   }
  ]
 }
