@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T07:14:55.784Z",
+ "generatedAt": "2026-12-26T14:11:43.924Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2785,7 +2785,7 @@
     ],
     [
      "2026-12-26",
-     48976.3473
+     49408.8878
     ]
    ]
   },
@@ -3735,6 +3735,18 @@
    "prevClose": 141.83
   },
   {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1576.5258,
+   "changePct": -0.72,
+   "changePctWindow": -2.06,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-26",
+   "prevClose": 1587.8991
+  },
+  {
    "symbol": "ORCL",
    "name": "Oracle Corp",
    "price": 119.12,
@@ -3771,6 +3783,18 @@
    "prevClose": 47.91
   },
   {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 49408.8878,
+   "changePct": -0.91,
+   "changePctWindow": -17.86,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-26",
+   "prevClose": 49860.8834
+  },
+  {
    "symbol": "SMCI",
    "name": "Super Micro Computer",
    "price": 27.4251,
@@ -3793,30 +3817,6 @@
    "session": "regular",
    "observedAt": "2026-12-24T20:52:17.000Z",
    "prevClose": 606.11
-  },
-  {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1559.894,
-   "changePct": -1.76,
-   "changePctWindow": -3.1,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-26",
-   "prevClose": 1587.8991
-  },
-  {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 48976.3473,
-   "changePct": -1.77,
-   "changePctWindow": -18.58,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-26",
-   "prevClose": 49860.8834
   }
  ]
 }
