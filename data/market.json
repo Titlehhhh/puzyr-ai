@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:08:16.442Z",
+ "generatedAt": "2026-12-27T20:39:04.794Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2769,7 +2769,7 @@
     ],
     [
      "2026-12-27",
-     49977.729
+     50196.5253
     ]
    ]
   },
@@ -3403,28 +3403,28 @@
  },
  "quotes": [
   {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1600.0944,
-   "changePct": 1.4,
-   "changePctWindow": 1.93,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2026-12-27",
-   "prevClose": 1578.0177
-  },
-  {
    "symbol": "BTC",
    "name": "Bitcoin",
-   "price": 49977.729,
-   "changePct": 1.37,
-   "changePctWindow": -14.66,
+   "price": 50196.5253,
+   "changePct": 1.81,
+   "changePctWindow": -14.29,
    "currency": "USD",
    "kind": "crypto",
    "session": "live",
    "observedAt": "2026-12-27",
    "prevClose": 49303.1618
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1606.5002,
+   "changePct": 1.8,
+   "changePctWindow": 2.34,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2026-12-27",
+   "prevClose": 1578.0177
   },
   {
    "symbol": "^GSPC",
