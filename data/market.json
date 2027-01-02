@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T03:27:08.895Z",
+ "generatedAt": "2027-01-02T10:50:48.344Z",
  "sources": [
   {
    "name": "Yahoo Finance",
@@ -2785,7 +2785,7 @@
     ],
     [
      "2027-01-02",
-     47203.7197
+     47119.5858
     ]
    ]
   },
@@ -3595,18 +3595,6 @@
    "prevClose": 466.37
   },
   {
-   "symbol": "BTC",
-   "name": "Bitcoin",
-   "price": 47203.7197,
-   "changePct": -0.29,
-   "changePctWindow": -26.25,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2027-01-02",
-   "prevClose": 47342.6834
-  },
-  {
    "symbol": "NVDA",
    "name": "NVIDIA Corp",
    "price": 134.45,
@@ -3643,18 +3631,6 @@
    "prevClose": 155.54
   },
   {
-   "symbol": "ETH",
-   "name": "Ethereum",
-   "price": 1543.9737,
-   "changePct": -0.34,
-   "changePctWindow": -14.15,
-   "currency": "USD",
-   "kind": "crypto",
-   "session": "live",
-   "observedAt": "2027-01-02",
-   "prevClose": 1549.3188
-  },
-  {
    "symbol": "NOW",
    "name": "ServiceNow",
    "price": 81.3248,
@@ -3689,6 +3665,18 @@
    "session": "post",
    "observedAt": "2027-01-01T00:50:51.000Z",
    "prevClose": 599.93
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "price": 47119.5858,
+   "changePct": -0.47,
+   "changePctWindow": -26.38,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2027-01-02",
+   "prevClose": 47342.6834
   },
   {
    "symbol": "HOOD",
@@ -3833,6 +3821,18 @@
    "session": "post",
    "observedAt": "2027-01-01T00:59:58.000Z",
    "prevClose": 144.7
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "price": 1525.4768,
+   "changePct": -1.54,
+   "changePctWindow": -15.18,
+   "currency": "USD",
+   "kind": "crypto",
+   "session": "live",
+   "observedAt": "2027-01-02",
+   "prevClose": 1549.3188
   }
  ]
 }
